@@ -2,13 +2,20 @@
 
 ---
 
-|  |  |
-|---|---|
-| ![University of San Andres](image.png) | <h2>Automatic Panorama Construction with SIFT, ANMS, Matching, DLT, and RANSAC</h2>
-<p><strong>Course:</strong> Artificial Vision<br>
-<strong>Institution:</strong> University of San Andres, Argentina<br>
-<strong>Program:</strong> AI Engineering<br>
-<strong>Academic Year:</strong> 3rd year</p> |
+<table>
+	<tr>
+		<td width="36%" align="center" valign="middle">
+			<img src="image.png" alt="University of San Andres logo" width="320" />
+		</td>
+		<td width="64%" valign="top">
+			<h2>Automatic Panorama Construction with SIFT, ANMS, Matching, DLT, and RANSAC</h2>
+			<p><strong>Course:</strong> Artificial Vision</p>
+			<p><strong>Institution:</strong> University of San Andres, Argentina</p>
+			<p><strong>Program:</strong> AI Engineering</p>
+			<p><strong>Academic Year:</strong> 3rd year</p>
+		</td>
+	</tr>
+</table>
 
 ## Project Overview
 
