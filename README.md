@@ -4,7 +4,11 @@
 
 |  |  |
 |---|---|
-| ![University of San Andres](image.png) | ## Automatic Panorama Construction with SIFT, ANMS, Matching, DLT, and RANSAC  <br><br> **Course:** Artificial Vision  <br> **Institution:** University of San Andres, Argentina  <br> **Program:** AI Engineering  <br> **Academic Year:** 3rd year |
+| ![University of San Andres](image.png) | <h2>Automatic Panorama Construction with SIFT, ANMS, Matching, DLT, and RANSAC</h2>
+<p><strong>Course:</strong> Artificial Vision<br>
+<strong>Institution:</strong> University of San Andres, Argentina<br>
+<strong>Program:</strong> AI Engineering<br>
+<strong>Academic Year:</strong> 3rd year</p> |
 
 ## Project Overview
 
@@ -97,8 +101,8 @@ For detailed derivations, quantitative results, and final conclusions, see:
 
 According to the report, this project was developed by:
 
-- **Antezana**
-- **Giacometti**
+- **Matias Antezana**
+- **Mateo Giacometti**
 
 ## License
 
